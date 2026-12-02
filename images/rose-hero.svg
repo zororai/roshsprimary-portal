@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Rose of Sharon Primary School emblem">
+  <defs>
+    <radialGradient id="petal" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#e2324b"/>
+      <stop offset="1" stop-color="#9e0b22"/>
+    </radialGradient>
+    <g id="rose">
+      <path d="M0-95 C55-95 95-55 95 0 C95 60 50 100 0 100 C-50 100 -95 60 -95 0 C-95 -55 -55 -95 0 -95Z" fill="url(#petal)"/>
+      <path d="M-70-20 C-60-75 10-90 45-55 C70-30 60 20 25 35 C-15 50 -55 30 -45 -5 C-38 -30 -5 -40 10 -25" fill="none" stroke="#7d0819" stroke-width="7" stroke-linecap="round"/>
+      <path d="M-80 30 C-50 75 40 80 75 35" fill="none" stroke="#7d0819" stroke-width="7" stroke-linecap="round"/>
+      <path d="M-20 -10 C-10 -22 12 -18 12 -2 C12 12 -8 16 -14 6" fill="none" stroke="#7d0819" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <!-- soft background shapes -->
+  <circle cx="400" cy="280" r="250" fill="#0b5d2e"/>
+  <circle cx="400" cy="280" r="250" fill="none" stroke="#f4b328" stroke-width="14"/>
+  <circle cx="400" cy="280" r="214" fill="none" stroke="#f4b328" stroke-width="3" stroke-dasharray="4 10"/>
+  <circle cx="120" cy="90" r="38" fill="#f4b328" opacity=".9"/>
+  <circle cx="700" cy="470" r="52" fill="#c8102e" opacity=".9"/>
+  <circle cx="690" cy="110" r="20" fill="#c8102e" opacity=".5"/>
+  <circle cx="110" cy="460" r="24" fill="#f4b328" opacity=".5"/>
+  <!-- stem and leaves -->
+  <path d="M400 330 C395 380 405 420 400 470" stroke="#2f9e5a" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M400 400 C350 370 300 385 285 420 C330 440 375 430 400 400Z" fill="#3fb56c"/>
+  <path d="M402 430 C450 395 505 405 520 440 C475 462 428 455 402 430Z" fill="#3fb56c"/>
+  <!-- rose -->
+  <use href="#rose" x="400" y="235"/>
+  <!-- banner -->
+  <path d="M190 470 h420 l-30 30 l30 30 h-420 l30 -30 z" fill="#f4b328"/>
+  <text x="400" y="509" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="24" font-weight="700" fill="#063d1e" letter-spacing="2">ROSE OF SHARON PRIMARY</text>
+</svg>

@@ -165,7 +165,7 @@
      background: #f9f9f9;
 }
  .theme_bg {
-     background: #38c8a8;
+     background: #c8102e;
 }
  .margin_top_30 {
      margin-top: 30px !important;
@@ -191,12 +191,12 @@
      font-weight: 400;
      position: relative;
      letter-spacing: -0.5px;
-     color: #114c7d;
-     border-left: solid #38c8a8 10px;
+     color: #0b5d2e;
+     border-left: solid #c8102e 10px;
      padding-left: 15px;
 }
  .main_heading h2 strong {
-     background: #38c8a8;
+     background: #c8102e;
      color: #fff;
      font-weight: 600;
      padding: 0 15px;
@@ -214,7 +214,7 @@
 }
  .small_main_heading h2 {
      padding: 2px 0 20px 0;
-     color: #114c7d;
+     color: #0b5d2e;
      font-weight: 400;
      font-size: 28px;
      background-image: url('../images/fevicon.png');
@@ -223,7 +223,7 @@
      letter-spacing: -0.5px;
 }
  .small_main_heading h2 strong {
-     color: #38c8a8;
+     color: #c8102e;
      font-weight: 600;
 }
  .main_bt {
@@ -289,7 +289,7 @@
      padding: 0px 5px;
      text-transform: uppercase;
      font-weight: 600;
-     background: #38c8a8;
+     background: #c8102e;
      position: fixed;
      bottom: 20px;
      z-index: 99;
@@ -443,7 +443,7 @@
      text-decoration: none;
 }
  .top-menu-left li a:hover {
-     color: #38c8a8;
+     color: #c8102e;
 }
  .right-dropdown-language {
      float: right;
@@ -459,7 +459,7 @@
      padding: 15px;
      background: #ffffff;
      list-style: none;
-     border: 2px solid #38c8a8;
+     border: 2px solid #c8102e;
      opacity: 0;
      visibility: hidden;
      -webkit-box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
@@ -494,7 +494,7 @@
      padding: 5px 0;
 }
  .dropdown-bar .dropdown-link li a:hover {
-     color: #38c8a8;
+     color: #c8102e;
 }
  .dropdown-bar .dropdown-link li a img {
      margin-right: 7px;
@@ -549,7 +549,7 @@
      border-radius: 0px;
 }
  #login-modal .modal-content .modal-header {
-     background: #38c8a8;
+     background: #c8102e;
      border-radius: 0;
 }
  #login-modal .modal-content .modal-body .form-group input {
@@ -619,7 +619,7 @@
      font-size: 20px;
      padding: 4px 15px;
      border-radius: 0px;
-     background-color: #38c8a8;
+     background-color: #c8102e;
      cursor: pointer;
 }
  .header-search form .search-btn:hover {
@@ -641,7 +641,7 @@
      padding: 15px;
      background: #ffffff;
      list-style: none;
-     border: 2px solid #38c8a8;
+     border: 2px solid #c8102e;
      opacity: 0;
      visibility: hidden;
      -webkit-box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
@@ -663,7 +663,7 @@
      transform: scaleY(1);
 }
  .inner-cart {
-     background: #38c8a8;
+     background: #c8102e;
      border-radius: 2px;
      padding: 0px;
      color: #ffffff;
@@ -684,10 +684,10 @@
      display: inline-block;
 }
  .cart-box a:hover {
-     color: #38c8a8;
+     color: #c8102e;
 }
  .cart-box a span.icon {
-     background: #38c8a8;
+     background: #c8102e;
      width: 30px;
      height: 40px;
      display: inline-block;
@@ -702,7 +702,7 @@
      right: -8px;
      top: -8px;
      line-height: initial;
-     background: #38c8a8;
+     background: #c8102e;
      padding: 3px;
      border-radius: 50%;
      width: 17px;
@@ -718,10 +718,10 @@
      display: inline-block;
 }
  .wish-box a:hover {
-     color: #38c8a8;
+     color: #c8102e;
 }
  .wish-box a span.icon {
-     background: #38c8a8;
+     background: #c8102e;
      width: 40px;
      height: 40px;
      display: inline-block;
@@ -760,7 +760,7 @@
      left: 0;
      width: 100%;
      height: 100%;
-     background-color: #38c8a8;
+     background-color: #c8102e;
      opacity: 0.4;
      transform: scale(0);
      -webkit-transform: scale(0);
@@ -776,7 +776,7 @@
      position: absolute;
      right: 0px;
      top: 0px;
-     background: #38c8a8;
+     background: #c8102e;
      color: #ffffff;
      width: 20px;
      height: 20px;
@@ -800,7 +800,7 @@
  .subtotal {
      text-align: left;
      text-transform: capitalize;
-     color: #38c8a8;
+     color: #c8102e;
      font-weight: 500;
      margin-bottom: 15px;
 }
@@ -829,7 +829,7 @@
      right: -8px;
      top: -8px;
      line-height: initial;
-     background: #38c8a8;
+     background: #c8102e;
      padding: 3px;
      border-radius: 50%;
      width: 17px;
@@ -870,7 +870,7 @@
      background: #ffffff;
 }
  .main-menu ul>li .sub-down li a {
-     color: #114c7d;
+     color: #0b5d2e;
      font-size: 15px;
      text-transform: capitalize;
      font-weight: 300;
@@ -965,7 +965,7 @@
 }
 
 .header_information {
-    background-color: #200769;
+    background-color: #0b5d2e;
     padding: 0 0;
     padding-top: 0px;
     margin-top: 0;
@@ -983,7 +983,7 @@
 .header_information::after {
     width: 75px;
     height: 90px;
-    background: url(../images/top_arrow.png);
+    background: #0b5d2e; clip-path: polygon(0 0, 100% 0, 100% 100%);
     display: block;
     content: "";
     position: absolute;
@@ -1009,7 +1009,7 @@ background-repeat: no-repeat;
 
 .mean-last {
    display: inline-block !important;
-background: #0f052f;
+background: #a50d26;
 margin: 0 !important;
 padding: 30px 36px 30px 16px;
 float: right;
@@ -1031,7 +1031,7 @@ width: 24%;
     width: 44px;
 height: 88px;
 margin-left: -51px;
-    background: url(../images/top_arrow2.png);
+    background: #a50d26; clip-path: polygon(0 0, 100% 0, 100% 100%);
     display: block;
     content: "";
     position: absolute;
@@ -1069,7 +1069,7 @@ background-repeat: no-repeat;
 }
  .text-bg {text-align: left;}
  .text-bg h1 {
-     color: #000;
+     color: #0b5d2e;
      padding-top: 50px;
     font-size: 71px;
     line-height: 85px;
@@ -1080,7 +1080,7 @@ background-repeat: no-repeat;
  .text-bg p {
      font-size: 17px;
      display: block;
-     color: #200769;
+     color: #0b5d2e;
      line-height: 25px;
      padding-bottom: 50px;
      font-weight: 500;
@@ -1100,14 +1100,14 @@ border-radius: 30px;
 margin-right: 10px;
  }
  .text-bg a:hover {
-     background-color: #200769;
-     border: #200769 solid 1px;
+     background-color: #0b5d2e;
+     border: #0b5d2e solid 1px;
     color: #fff;
 }
  .text {
      position: inherit;
      text-align: left;
-     background: #0fbbad;
+     background: #a50d26;
      width: 100%;
      bottom: auto;
      padding: 0;
@@ -1199,8 +1199,8 @@ border-radius: 30px;
 
 
  .about .about-box a:hover{ 
-     background-color: #200769;
-     border: #200769 solid 1px;
+     background-color: #0b5d2e;
+     border: #0b5d2e solid 1px;
     color: #fff;
  }
  .about .about-box figure {
@@ -1226,7 +1226,7 @@ border-radius: 30px;
      text-align: center;
 }
  .important .titlepage span {padding-top: 30px; display: inline-block; font-size: 17px;}
- .important_bg {background: #200769; padding: 60px 0px;}
+ .important_bg {background: #0b5d2e; padding: 60px 0px;}
 .important_bg .important_box {
      text-align: center;
 }
@@ -1322,10 +1322,10 @@ box-shadow: #ddd 0px 0px 0px 0px;
 .overlay {
     position: absolute;
     bottom: 0;
-    background: #200769;
+    background: #0b5d2e;
 
 }
-.box_bg_img .box_my:hover .overlay {background: #200769bd;}
+.box_bg_img .box_my:hover .overlay {background: #0b5d2ebd;}
 
 
  .box_text {
@@ -1359,8 +1359,8 @@ float: right;
 margin-top: 20px;
 }
  .box_text a:hover {
-     background-color: #200769;
-     border: #200769 solid 1px;
+     background-color: #0b5d2e;
+     border: #0b5d2e solid 1px;
      color: #fff;
 }
 .padding_left3 {padding-left: 0px;}
@@ -1374,7 +1374,7 @@ margin-top: 20px;
 /** end learn **/
 
 /** make **/
-.make {background: #200769; margin-top: 90px; padding: 50px 0px;}
+.make {background: #0b5d2e; margin-top: 90px; padding: 50px 0px;}
 .make .titlepage {text-align: left; padding-bottom: 30px;}
 .white_colo {color: #fff;}
 .make_text p {color: #fff;}
@@ -1383,7 +1383,7 @@ margin-top: 20px;
     font-size: 16px;
 border: #fff solid 1px;
 background-color: #fff;
-color: #200769;
+color: #0b5d2e;
 padding: 9px 0px;
 max-width: 171px;
 width: 100%;
@@ -1416,7 +1416,7 @@ margin-top: 20px;
      padding-bottom: 60px;
 }
 .titlepage span {padding-top: 30px; display: inline-block; font-size: 17px; color: #000;}
-.yellow {color: #200769; font-weight: bold;}
+.yellow {color: #c8102e; font-weight: bold;}
  .titlepage h2 {
      padding: 0;
      font-weight: bold;
@@ -1491,8 +1491,8 @@ margin-top: 20px;
      transition: all 0.3s ease-in;
 }
  .contact .contact_bg .send:hover {
-     background-color: #200769;
-border: #200769 solid 1px;
+     background-color: #0b5d2e;
+border: #0b5d2e solid 1px;
 color: #fff;
 transition: all 0.3s ease-in;
 border-radius:50px; 
@@ -1502,7 +1502,7 @@ border-radius:50px;
 
 /** footer **/
  .footer {
-     background: #0f0824;
+     background: #063d1e;
      
      margin-top: 125px;
 }
@@ -1556,8 +1556,8 @@ padding-bottom: 20px;
       transition: all 0.3s ease-in;
 }
  .submit:hover {
-     background: #200769;
-     border: #200769 solid 1px;
+     background: #0b5d2e;
+     border: #0b5d2e solid 1px;
      color: #fff;
      transition: all 0.3s ease-in;
 
@@ -1656,7 +1656,7 @@ padding-bottom: 20px;
  .copyright {
      padding: 20px 0px;
      margin-top: 55px;
-     background-color: #180b3f;
+     background-color: #08401f;
 }
  .copyright p {
      color: #fff;
