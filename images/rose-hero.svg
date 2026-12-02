@@ -13,12 +13,12 @@
   </defs>
   <!-- soft background shapes -->
   <circle cx="400" cy="280" r="250" fill="#0b5d2e"/>
-  <circle cx="400" cy="280" r="250" fill="none" stroke="#f4b328" stroke-width="14"/>
-  <circle cx="400" cy="280" r="214" fill="none" stroke="#f4b328" stroke-width="3" stroke-dasharray="4 10"/>
-  <circle cx="120" cy="90" r="38" fill="#f4b328" opacity=".9"/>
+  <circle cx="400" cy="280" r="250" fill="none" stroke="#c8102e" stroke-width="14"/>
+  <circle cx="400" cy="280" r="214" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="4 10"/>
+  <circle cx="120" cy="90" r="38" fill="#0b5d2e" opacity=".9"/>
   <circle cx="700" cy="470" r="52" fill="#c8102e" opacity=".9"/>
   <circle cx="690" cy="110" r="20" fill="#c8102e" opacity=".5"/>
-  <circle cx="110" cy="460" r="24" fill="#f4b328" opacity=".5"/>
+  <circle cx="110" cy="460" r="24" fill="#0b5d2e" opacity=".4"/>
   <!-- stem and leaves -->
   <path d="M400 330 C395 380 405 420 400 470" stroke="#2f9e5a" stroke-width="12" fill="none" stroke-linecap="round"/>
   <path d="M400 400 C350 370 300 385 285 420 C330 440 375 430 400 400Z" fill="#3fb56c"/>
@@ -26,6 +26,6 @@
   <!-- rose -->
   <use href="#rose" x="400" y="235"/>
   <!-- banner -->
-  <path d="M190 470 h420 l-30 30 l30 30 h-420 l30 -30 z" fill="#f4b328"/>
-  <text x="400" y="509" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="24" font-weight="700" fill="#063d1e" letter-spacing="2">ROSE OF SHARON PRIMARY</text>
+  <path d="M190 470 h420 l-30 30 l30 30 h-420 l30 -30 z" fill="#c8102e"/>
+  <text x="400" y="509" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff" letter-spacing="1.5">ROSE OF SHARON PRIMARY</text>
 </svg>

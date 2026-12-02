@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" role="img" aria-label="Dr. Fatima Maruta">
   <rect width="600" height="460" rx="18" fill="#0b5d2e"/>
-  <rect x="14" y="14" width="572" height="432" rx="12" fill="none" stroke="#f4b328" stroke-width="3"/>
+  <rect x="14" y="14" width="572" height="432" rx="12" fill="none" stroke="#ffffff" stroke-width="3"/>
   <circle cx="540" cy="60" r="90" fill="#fff" opacity=".06"/>
   <circle cx="50" cy="420" r="70" fill="#c8102e" opacity=".55"/>
   <g transform="translate(300 190)">
-    <circle r="62" fill="#f4b328"/>
+    <circle r="62" fill="#ffffff"/>
     <circle r="52" fill="#c8102e"/>
     <path d="M-30-6 C-24-36 8-42 22-26 C34-12 28 12 10 18 C-8 24 -26 12 -20 -4 C-16 -14 -2 -18 6 -10" fill="none" stroke="#7d0819" stroke-width="5" stroke-linecap="round"/>
     <path d="M-36 14 C-22 36 20 38 34 16" fill="none" stroke="#7d0819" stroke-width="5" stroke-linecap="round"/>
   </g>
   <text x="300" y="292" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="700" fill="#fff">Dr. Fatima Maruta</text>
-  <text x="300" y="328" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="17" fill="#f4b328" letter-spacing="3">DIRECTOR OF EDUCATION</text>
+  <text x="300" y="328" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="17" fill="#ffffff" opacity=".85" letter-spacing="3">DIRECTOR OF EDUCATION</text>
 </svg>
